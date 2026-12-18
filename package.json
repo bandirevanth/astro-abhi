@@ -5,7 +5,7 @@
   "homepage": "https://astro-abhi.vercel.app",
   "dependencies": {
     "classnames": "^2.3.1",
-    "i18next": "^21.6.14",
+    "i18next": "^27.2.13",
     "react": "^18.0.0",
     "react-device-detect": "^2.2.3",
     "react-dom": "^18.0.0",
